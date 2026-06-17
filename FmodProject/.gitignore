@@ -1,0 +1,13 @@
+# FMOD Studio project — local & generated files (do not commit)
+# Commit only: *.fspro and the Metadata/ folder (your events, parameters, mixer).
+
+# Per-user workspace/view state
+.user/
+
+# Local cache & temp
+.cache/
+.unsaved/
+
+# Built banks output (regenerable via Build / F7).
+# In this setup banks are also emitted to Assets/StreamingAssets (ignored by the root .gitignore).
+/Build/

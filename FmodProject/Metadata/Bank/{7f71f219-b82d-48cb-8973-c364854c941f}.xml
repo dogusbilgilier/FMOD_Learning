@@ -1,6 +1,6 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <objects serializationModel="Studio.02.03.00">
-	<object class="Bank" id="{cc9745c9-7e30-4fe6-80e8-8d3a95eae87b}">
+	<object class="Bank" id="{7f71f219-b82d-48cb-8973-c364854c941f}">
 		<property name="name">
 			<value>Master</value>
 		</property>

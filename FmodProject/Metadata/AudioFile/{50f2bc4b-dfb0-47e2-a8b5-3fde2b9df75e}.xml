@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<objects serializationModel="Studio.02.03.00">
+	<object class="AudioFile" id="{50f2bc4b-dfb0-47e2-a8b5-3fde2b9df75e}">
+		<property name="assetPath">
+			<value>CollisionWalls.wav</value>
+		</property>
+		<property name="frequencyInKHz">
+			<value>44.0999985</value>
+		</property>
+		<property name="channelCount">
+			<value>2</value>
+		</property>
+		<property name="length">
+			<value>1</value>
+		</property>
+		<relationship name="masterAssetFolder">
+			<destination>{1b983c4b-d249-4e83-b92e-972704a04a74}</destination>
+		</relationship>
+	</object>
+</objects>
